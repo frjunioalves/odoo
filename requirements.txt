@@ -1,0 +1,50 @@
+# Dependências Python para módulos OCA 19.0 e MuK IT
+# Core para parser de external_dependencies do Odoo 19
+packaging
+
+# Brasil (l10n-brazil)
+brazil_fiscal_client
+brazilcep
+brazilfiscalreport>=1.3.1
+email-validator
+erpbrasil-base>=2.5.0
+erpbrasil.assinatura>=1.7.0
+erpbrasil.edoc>=2.5.2
+erpbrasil.transmissao>=1.1.0
+nfelib[soap]>=3.3.0
+num2words
+openupgradelib
+phonenumbers
+transitions
+unidecode
+workalendar
+xmldiff
+xsdata
+
+# Relatórios (reporting-engine) e planilhas
+openpyxl>=3.1.0
+py3o.formats
+py3o.template
+xlrd
+
+# Bancos e contabilidade
+ofxparse
+python-stdnum
+
+# API / FastAPI / Integrações
+a2wsgi>=1.10.6
+cachetools
+fastapi
+fastapi-openapi-overrides
+jsonschema
+parse-accept-language
+python-multipart
+PyYAML
+ujson
+
+# Segurança, Autenticação e Backup
+paramiko<4.0.0
+pysftp
+python-dateutil
+python-jose
+requests-oauthlib
